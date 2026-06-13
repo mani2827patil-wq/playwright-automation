@@ -1,0 +1,6 @@
+PostData:  {
+  title: 'Playwright API Testing',
+  body: 'Testing POST request with Playwright',
+  userId: 1,
+  id: 101
+}
